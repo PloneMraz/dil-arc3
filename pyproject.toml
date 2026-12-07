@@ -9,7 +9,7 @@ description = "An ARC-AGI-3 agent whose whole operation is the DIL protocol"
 requires-python = ">=3.12"
 license = "MIT-0"
 license-files = ["LICENSE"]
-authors = [{ name = "Plone Mraz" }]
+authors = [{ name = "Huỳnh Mai Phúc (Plone Mraz)" }]
 
 # No runtime dependencies, and that is a requirement rather than a boast:
 # Kaggle disables the network on every accelerated session, so anything the
